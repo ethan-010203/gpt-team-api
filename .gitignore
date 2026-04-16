@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+.DS_Store
+
+# Local secrets and session data
+config.json
+.session.cookies.txt

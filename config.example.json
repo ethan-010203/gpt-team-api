@@ -1,0 +1,9 @@
+{
+  "access_token": "YOUR_ACCESS_TOKEN",
+  "account_id": "",
+  "team_name": "",
+  "subscription_plan": "",
+  "base_url": "https://chatgpt.com/backend-api",
+  "proxy": "",
+  "max_members": 6
+}
